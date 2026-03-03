@@ -1,0 +1,249 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background-color: #ffffff;
+  font-family: "Helvetica Neue", Helvetica, "Nimbus Sans", Arial, sans-serif;
+}
+
+.app-wrapper {
+  width: 100%;
+}
+
+/* Navigazione Superiore */
+.discogs-topbar {
+  background-color: #222;
+  padding: 10px 20px;
+  color: white;
+}
+
+.topbar-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: -1px;
+}
+
+.search-container {
+  flex-grow: 1;
+  max-width: 600px;
+}
+
+.main-search {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  font-size: 14px;
+  outline: none;
+}
+
+.top-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-left: auto;
+}
+
+.avatar-circle {
+  width: 30px;
+  height: 30px;
+  background-color: #ddd;
+  border-radius: 50%;
+}
+
+/* Navigazione a Schede */
+.discogs-tabs {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 20px 20px 0 20px;
+  margin-bottom: 20px;
+}
+
+.tabs-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 20px;
+}
+
+.tab-link {
+  color: #00509e;
+  font-size: 15px;
+  padding-bottom: 15px;
+  cursor: pointer;
+}
+
+.tab-link.active {
+  color: #333;
+  font-weight: bold;
+  border-bottom: 3px solid #333;
+}
+
+/* Contenitore Principale */
+.main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 40px 20px;
+}
+
+.collection-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.stat-values {
+  color: #555;
+  margin-left: 5px;
+}
+
+.toggle-form-btn, .save-btn {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #00509e;
+}
+
+.save-btn {
+  background-color: #00509e;
+  color: white;
+  border: none;
+}
+
+/* Modulo di aggiunta */
+.add-form-section {
+  background: #f9f9f9;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  margin-bottom: 20px;
+}
+
+.add-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.add-form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  flex: 1;
+  min-width: 140px;
+  font-size: 13px;
+}
+
+/* Griglia Vinili */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.vinyl-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 3px;
+  overflow: hidden;
+  position: relative;
+  transition: box-shadow 0.2s;
+}
+
+.vinyl-card:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-bottom: 1px solid #eee;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.remove-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.vinyl-card:hover .remove-btn {
+  opacity: 1;
+}
+
+/* Testi Card */
+.card-info {
+  padding: 10px;
+  font-size: 13px;
+}
+
+.title {
+  margin: 0 0 2px 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #8b008b; /* Il viola classico dei link Discogs */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+.title:hover {
+  text-decoration: underline;
+}
+
+.artist {
+  margin: 0 0 8px 0;
+  color: #555;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.meta-year {
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.format {
+  font-weight: normal;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.record-icon {
+  font-size: 14px;
+  color: #666;
+}
